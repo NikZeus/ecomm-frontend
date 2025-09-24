@@ -1,0 +1,14 @@
+.profile-page {
+    padding: 2rem;
+    max-width: 800px;
+    margin: auto;
+}
+
+.profile-page h1, .profile-page h2 {
+    margin-bottom: 1.5rem;
+}
+
+.profile-page p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Classic T-Shirt",
+    "category": "Apparel",
+    "price": 25.99,
+    "stock": 100,
+    "imageUrl": "https://via.placeholder.com/150/FFC0CB/000000?Text=T-Shirt"
+  },
+  {
+    "id": 2,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 79.99,
+    "stock": 50,
+    "imageUrl": "https://via.placeholder.com/150/ADD8E6/000000?Text=Headphones"
+  },
+  {
+    "id": 3,
+    "name": "Coffee Mug",
+    "category": "Home Goods",
+    "price": 12.50,
+    "stock": 200,
+    "imageUrl": "https://via.placeholder.com/150/90EE90/000000?Text=Mug"
+  },
+  {
+    "id": 4,
+    "name": "Leather Wallet",
+    "category": "Accessories",
+    "price": 45.00,
+    "stock": 75,
+    "imageUrl": "https://via.placeholder.com/150/D3D3D3/000000?Text=Wallet"
+  },
+  {
+    "id": 5,
+    "name": "Running Shoes",
+    "category": "Footwear",
+    "price": 89.99,
+    "stock": 40,
+    "imageUrl": "https://via.placeholder.com/150/FFFF00/000000?Text=Shoes"
+  }
+]

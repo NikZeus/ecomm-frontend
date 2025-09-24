@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "customer@example.com",
+    "password": "password123",
+    "role": "customer",
+    "address": "123 Main St, Anytown, USA"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "admin@example.com",
+    "password": "adminpass",
+    "role": "admin"
+  },
+  {
+    "id": 3,
+    "name": "Peter Jones",
+    "email": "peter@example.com",
+    "password": "password123",
+    "role": "customer",
+    "address": "456 Oak Ave, Anytown, USA"
+  }
+]

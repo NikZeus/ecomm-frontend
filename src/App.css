@@ -1,0 +1,12 @@
+.app-content {
+  min-height: calc(100vh - 150px);
+  /* Adjust based on header/footer height */
+  padding: 0 2rem;
+}
+
+/* A simple loading text style */
+p[loading] {
+  text-align: center;
+  font-size: 1.2rem;
+  padding: 2rem;
+}
